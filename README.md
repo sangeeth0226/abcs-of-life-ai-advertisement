@@ -15,6 +15,7 @@ abcs-of-life-ai-advertisement/
 ├── Tools Used and Main Prompts - The ABCs of Life.pdf
 ├── abcs_of_life_prompts.pdf
 └── README.md
+``` 
 
 All core deliverables—the final 9:16 MP4 ad, workflow/prompt documentation, and structured JSON breakdown—are grouped at the repository root so reviewers can inspect the video and prompts in one place.
 
