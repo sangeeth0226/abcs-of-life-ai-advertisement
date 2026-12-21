@@ -8,7 +8,7 @@ A 32-second vertical (9:16) raw UGC-style AI advertisement created for **The ABC
 - **Production Effort:** ~5 hours
 
 ## Project Structure
-```text
+```text 
 abcs-of-life-ai-advertisement/
 ├── ABCs_of_Life_ad_32s_.mp4
 ├── Tools Used and Main Prompts - The ABCs of Life.pdf
