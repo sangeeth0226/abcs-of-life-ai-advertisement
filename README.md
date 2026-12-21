@@ -13,7 +13,7 @@ abcs-of-life-ai-advertisement/
 ├── ABCs_of_Life_ad_32s_.mp4
 ├── Tools Used and Main Prompts - The ABCs of Life.pdf
 ├── abcs_of_life_prompts.pdf
-└── README.md '''
+└── README.md ```
 
 ## Tools Used
 - **Image Generation:** Gemini (7 continuous reference stills matching wardrobe, lighting, and book spreads)
